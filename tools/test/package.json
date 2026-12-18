@@ -1,0 +1,14 @@
+{
+  "name": "hsk-app-tests",
+  "private": true,
+  "description": "Kiểm thử chế độ tài khoản (Firebase) trên emulator. Không cần cho việc chạy app.",
+  "scripts": {
+    "test": "firebase emulators:exec --only auth,firestore --project demo-hsk --config ../../firebase.json \"node emu-adapter.test.js && node e2e.test.js\""
+  },
+  "devDependencies": {
+    "fake-indexeddb": "^6.0.0",
+    "firebase": "13.5.1",
+    "firebase-tools": "^14.0.0",
+    "jsdom": "^24.0.0"
+  }
+}

@@ -1,0 +1,101 @@
+# index	entry	vi (cách nhau bằng ;)	hanViet	hvMatch (same|partial|trap|để trống)	src=ai
+1	爱	yêu; thích	ái	partial
+2	八	tám	bát	partial
+3	爸爸	bố, ba	bá bá	
+4	吧	trợ từ cuối câu: nhé, đi, chứ (gợi ý, đề nghị, phỏng đoán)	ba	
+5	白天	ban ngày	bạch thiên	partial
+6	百	trăm	bách	partial
+7	半	nửa, rưỡi	bán	trap
+8	包子	bánh bao	bao tử	trap
+9	杯子	cái cốc, cái ly	bôi tử	
+10	本1	quyển, cuốn (lượng từ cho sách vở)	bản	partial
+11	边	bên, cạnh, phía	biên	partial
+12	病	bệnh; ốm	bệnh	same
+13	不	không	bất	partial
+14	不客气	không có gì, đừng khách sáo	bất khách khí	partial
+15	不要	đừng; không muốn	bất yếu	
+16	菜	món ăn; rau	thái	
+17	茶	trà, chè	trà	same
+18	唱	hát	xướng	partial
+19	超市	siêu thị	siêu thị	same
+20	车	xe	xa	trap
+21	吃	ăn	ngật	
+22	出租车	taxi, xe cho thuê	xuất tô xa	partial
+23	穿	mặc (quần áo); đi (giày)	xuyên	partial
+24	打电话	gọi điện thoại	đả điện thoại	partial
+25	大	to, lớn	đại	partial
+26	大家	mọi người	đại gia	trap
+27	大学	đại học	đại học	same
+28	大学生	sinh viên	đại học sinh	partial
+29	到	đến, tới	đáo	partial
+30	的	trợ từ: của; (đặt sau định ngữ)	đích	trap
+31	弟弟	em trai	đệ đệ	partial
+32	第	thứ (đứng trước số thứ tự)	đệ	partial
+33	点1	giờ (điểm giờ); một chút; dấu chấm	điểm	partial
+34	电话	điện thoại	điện thoại	same
+35	电脑	máy tính	điện não	trap
+36	电视	tivi, truyền hình	điện thị	partial
+37	电影	phim, điện ảnh	điện ảnh	same
+38	电影院	rạp chiếu phim	điện ảnh viện	partial
+39	店	cửa hàng, quán	điếm	trap
+40	东西	đồ vật, đồ đạc	đông tây	trap
+41	都	đều	đô	trap
+42	读	đọc	độc	partial
+43	读书	đọc sách; đi học	độc thư	partial
+44	对	đúng; đối với; với	đối	partial
+45	对不起	xin lỗi	đối bất khởi	
+46	多	nhiều	đa	partial
+47	多少	bao nhiêu	đa thiểu	partial
+48	儿子	con trai	nhi tử	partial
+49	二	hai	nhị	partial
+50	饭	cơm; bữa ăn	phạn	
+51	饭店	nhà hàng; khách sạn	phạn điếm	
+52	房间	phòng	phòng gian	partial
+53	飞机	máy bay	phi cơ	same
+54	非常	rất, vô cùng	phi thường	partial
+55	分	phút; xu (tiền); chia	phân	partial
+56	分钟	phút	phân chung	
+57	高兴	vui, vui mừng	cao hứng	partial
+58	哥哥	anh trai	ca ca	
+59	歌	bài hát	ca	partial
+60	个	cái, chiếc (lượng từ chung)	cá	trap
+61	给	cho, đưa	cấp	partial
+62	工作	làm việc; công việc	công tác	partial
+63	公司	công ty	công ti	same
+64	狗	chó	cẩu	partial
+65	贵	đắt; quý	quý	partial
+66	国	nước, quốc gia	quốc	partial
+67	还	vẫn, còn	hoàn	trap
+68	孩子	trẻ con; con cái	hài tử	partial
+69	汉语	tiếng Hán, tiếng Trung	Hán ngữ	same
+70	汉字	chữ Hán	Hán tự	same
+71	好	tốt, hay	hảo	partial
+72	好吃	ngon	hảo ngật	
+73	好看	đẹp; hay (phim, sách)	hảo khán	
+74	好听	hay, êm tai	hảo thính	
+75	好玩儿	vui, thú vị	hảo ngoạn nhi	
+76	号	ngày (trong tháng); số	hiệu	partial
+77	喝	uống	hát	trap
+78	和1	và; với	hòa	partial
+79	很	rất	ngận	
+80	后	sau, phía sau	hậu	partial
+81	回	về, quay về; lần	hồi	partial
+82	会1	biết (làm gì); sẽ	hội	trap
+83	火车	tàu hỏa	hỏa xa	partial
+84	鸡蛋	trứng gà	kê đản	partial
+85	几	mấy	kỷ	
+86	家	nhà; gia đình	gia	partial
+87	家人	người nhà	gia nhân	trap
+88	见	gặp, thấy	kiến	partial
+89	件	cái, chiếc (lượng từ cho quần áo, sự việc)	kiện	partial
+90	饺子	sủi cảo, bánh chẻo	giảo tử	
+91	叫	gọi; tên là	khiếu	partial
+92	姐姐	chị gái	thư thư	
+93	今年	năm nay	kim niên	partial
+94	今天	hôm nay	kim thiên	partial
+95	九	chín	cửu	partial
+96	觉得	cảm thấy, thấy rằng	giác đắc	
+97	开	mở; lái (xe)	khai	partial
+98	开车	lái xe	khai xa	partial
+99	看	nhìn, xem; đọc	khán	partial
+100	看病	khám bệnh; đi khám bệnh	khán bệnh	partial

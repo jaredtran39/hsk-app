@@ -1,0 +1,101 @@
+# index	entry	vi (cách nhau bằng ;)	hanViet	hvMatch (same|partial|trap|để trống)	src=ai. HSK 2 (đề cương 2025)
+401	门口	cửa ra vào	môn khẩu	
+402	门票	vé vào cửa	môn phiếu	partial
+403	面1	phía, mặt (hậu tố chỉ phương hướng)	diện	partial
+404	名	tên; lượng từ cho người, thứ hạng	danh	partial
+405	拿	cầm, lấy	nã	trap
+406	那么	như vậy; thế thì	na ma	
+407	那样	như thế	na dạng	
+408	奶茶	trà sữa	nãi trà	partial
+409	奶奶	bà nội	nãi nãi	
+410	男孩儿	bé trai	nam hài nhi	partial
+411	鸟	chim	điểu	partial
+412	女孩儿	bé gái	nữ hài nhi	partial
+413	旁边	bên cạnh	bàng biên	partial
+414	跑	chạy	bào	trap
+415	跑步	chạy bộ	bào bộ	
+416	票	vé	phiếu	same
+417	妻子	vợ	thê tử	trap
+418	起来	dậy, đứng dậy; bổ ngữ: lên, bắt đầu	khởi lai	partial
+419	前面	phía trước	tiền diện	partial
+420	晴	nắng, trời quang	tình	trap
+421	球	quả bóng	cầu	partial
+422	让	để, cho; bảo; nhường	nhượng	partial
+423	肉	thịt	nhục	trap
+424	商场	trung tâm thương mại	thương trường	trap
+425	上来	lên (đây)	thượng lai	
+426	上面	phía trên	thượng diện	partial
+427	上去	lên (đó)	thượng khứ	
+428	上网	lên mạng	thượng võng	
+429	身体	cơ thể; sức khỏe	thân thể	same
+430	生日	sinh nhật	sinh nhật	same
+431	时	lúc, khi; giờ	thời	partial
+432	事情	việc, sự việc	sự tình	same
+433	手	tay	thủ	partial
+434	手表	đồng hồ đeo tay	thủ biểu	partial
+435	书包	cặp sách	thư bao	partial
+436	舒服	dễ chịu, thoải mái	thư phục	
+437	送	tặng; tiễn; đưa	tống	partial
+438	虽然	tuy, mặc dù	tuy nhiên	trap
+439	所以	cho nên, vì vậy	sở dĩ	trap
+440	疼	đau	đông	trap
+441	踢	đá	thích	trap
+442	题	đề, câu hỏi (bài tập)	đề	same
+443	条	lượng từ cho vật dài: cái, con, chiếc	điều	partial
+444	跳舞	nhảy múa	khiêu vũ	same
+445	头	đầu	đầu	same
+446	外国	nước ngoài	ngoại quốc	same
+447	外面	bên ngoài	ngoại diện	partial
+448	完	xong, hết	hoàn	partial
+449	万	vạn, mười nghìn	vạn	same
+450	网上	trên mạng	võng thượng	
+451	往	về phía, hướng tới	vãng	
+452	忘	quên	vong	partial
+453	为什么	tại sao	vị thập ma	
+454	位	vị (lượng từ lịch sự cho người)	vị	same
+455	希望	hy vọng	hy vọng	same
+456	洗	rửa, giặt	tẩy	partial
+457	洗手间	nhà vệ sinh	tẩy thủ gian	
+458	下来	xuống (đây)	hạ lai	partial
+459	下面	phía dưới	hạ diện	partial
+460	下去	xuống (đó); tiếp tục	hạ khứ	partial
+461	小孩儿	trẻ con	tiểu hài nhi	partial
+462	小时候	lúc nhỏ	tiểu thời hậu	
+463	笑	cười	tiếu	partial
+464	姓	họ; mang họ	tính	trap
+465	姓名	họ tên	tính danh	partial
+466	颜色	màu sắc	nhan sắc	trap
+467	眼睛	mắt	nhãn tình	partial
+468	药	thuốc	dược	partial
+469	药店	hiệu thuốc	dược điếm	partial
+470	爷爷	ông nội	gia gia	
+471	一会儿	một lát	nhất hội nhi	
+472	一起	cùng nhau	nhất khởi	
+473	已经	đã	dĩ kinh	
+474	意思	ý nghĩa	ý tư	partial
+475	因为	vì, bởi vì	nhân vi	partial
+476	阴	âm u, trời râm	âm	partial
+477	游	bơi; đi chơi	du	partial
+478	游泳	bơi	du vịnh	
+479	有时	có lúc, đôi khi	hữu thời	
+480	有意思	thú vị, hay	hữu ý tư	
+481	右	bên phải	hữu	partial
+482	右边	bên phải	hữu biên	partial
+483	鱼	cá	ngư	partial
+484	远	xa	viễn	partial
+485	运动	vận động; thể thao	vận động	same
+486	站1	trạm, bến	trạm	same
+487	丈夫	chồng	trượng phu	trap
+488	这么	như vậy, thế này	giá ma	
+489	这样	như thế này	giá dạng	
+490	着	trợ từ chỉ trạng thái đang tiếp diễn	trước	
+491	正	đang; chính, ngay	chính	partial
+492	周	tuần	chu	partial
+493	准备	chuẩn bị	chuẩn bị	same
+494	自己	tự mình, bản thân	tự kỷ	trap
+495	走	đi bộ; rời đi	tẩu	partial
+496	走路	đi bộ	tẩu lộ	
+497	足球	bóng đá	túc cầu	same
+498	最	nhất (mức cao nhất)	tối	partial
+499	左	bên trái	tả	partial
+500	左边	bên trái	tả biên	partial

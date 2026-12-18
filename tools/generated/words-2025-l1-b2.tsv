@@ -1,0 +1,101 @@
+# index	entry	vi	hanViet	hvMatch (same|partial|trap|để trống)	src=ai
+101	看见	nhìn thấy	khán kiến	
+102	可以	có thể; được	khả dĩ	partial
+103	课	bài học; tiết học	khóa	partial
+104	口	miệng; (lượng từ đếm người trong nhà)	khẩu	partial
+105	块	miếng, cục; đồng (tiền, khẩu ngữ)	khối	partial
+106	来	đến, tới	lai	partial
+107	老师	thầy giáo, cô giáo	lão sư	partial
+108	了	trợ từ: rồi, đã (hoàn thành, thay đổi)	liễu	
+109	冷	lạnh	lãnh	partial
+110	里	trong, bên trong	lý	
+111	两1	hai (dùng trước lượng từ)	lưỡng	partial
+112	零	số không, linh	linh	partial
+113	六	sáu	lục	partial
+114	妈妈	mẹ, má	ma ma	
+115	吗	trợ từ nghi vấn: không? à?	ma	
+116	买	mua	mãi	trap
+117	卖	bán	mại	partial
+118	忙	bận	mang	trap
+119	猫	mèo	miêu	partial
+120	没关系	không sao, không có gì	một quan hệ	trap
+121	没事	không sao; không có việc gì	một sự	trap
+122	没有	không có; chưa	một hữu	trap
+123	妹妹	em gái	muội muội	partial
+124	们	hậu tố chỉ số nhiều (cho người)	môn	
+125	米饭	cơm	mễ phạn	
+126	面包	bánh mì	diện bao	
+127	面条儿	mì sợi	diện điều nhi	
+128	名字	tên	danh tự	partial
+129	明年	năm sau, sang năm	minh niên	partial
+130	明天	ngày mai	minh thiên	partial
+131	哪	nào	na	
+132	哪个	cái nào	na cá	
+133	哪里	ở đâu	na lý	
+134	哪儿	ở đâu	na nhi	
+135	哪些	những ... nào	na ta	
+136	那	kia, đó	na	
+137	那边	bên kia, chỗ kia	na biên	
+138	那个	cái kia, cái đó	na cá	
+139	那里	ở đó, chỗ kia	na lý	
+140	那儿	ở đó, chỗ kia	na nhi	
+141	那些	những ... kia	na ta	
+142	男	nam, con trai	nam	same
+143	男朋友	bạn trai	nam bằng hữu	partial
+144	呢	trợ từ: thế, nhỉ; còn ... thì sao	ni	
+145	能	có thể (có khả năng)	năng	partial
+146	你	bạn, anh, chị (ngôi thứ hai)	nhĩ	
+147	你好	xin chào	nhĩ hảo	
+148	你们	các bạn	nhĩ môn	
+149	年	năm	niên	partial
+150	您	ông, bà, ngài (kính trọng)	nâm	
+151	牛奶	sữa bò	ngưu nãi	partial
+152	女	nữ, con gái	nữ	same
+153	女儿	con gái (của bố mẹ)	nữ nhi	partial
+154	女朋友	bạn gái	nữ bằng hữu	partial
+155	女士	bà, quý bà, chị (lịch sự)	nữ sĩ	trap
+156	朋友	bạn	bằng hữu	same
+157	便宜	rẻ	tiện nghi	trap
+158	漂亮	đẹp, xinh	phiêu lượng	
+159	苹果	quả táo	bình quả	
+160	七	bảy	thất	partial
+161	起床	thức dậy, ngủ dậy	khởi sàng	partial
+162	千	nghìn	thiên	partial
+163	前	trước, phía trước	tiền	trap
+164	钱	tiền	tiền	same
+165	请	mời; xin, vui lòng	thỉnh	partial
+166	请问	xin hỏi	thỉnh vấn	partial
+167	去	đi	khứ	partial
+168	去年	năm ngoái	khứ niên	partial
+169	热	nóng	nhiệt	partial
+170	人	người	nhân	partial
+171	认识	quen, biết (người)	nhận thức	trap
+172	日	ngày	nhật	partial
+173	三	ba	tam	partial
+174	商店	cửa hàng	thương điếm	partial
+175	上	trên; lên	thượng	partial
+176	上班	đi làm	thượng ban	
+177	上课	lên lớp, vào học	thượng khóa	
+178	上午	buổi sáng	thượng ngọ	partial
+179	上学	đi học	thượng học	
+180	少	ít	thiểu	partial
+181	谁	ai	thùy	
+182	什么	cái gì, gì	thập ma	
+183	生病	bị ốm, mắc bệnh	sinh bệnh	partial
+184	十	mười	thập	partial
+185	时候	lúc, khi	thời hậu	
+186	时间	thời gian	thời gian	same
+187	事	việc, chuyện	sự	partial
+188	是	là	thị	
+189	手机	điện thoại di động	thủ cơ	partial
+190	书	sách	thư	trap
+191	书店	hiệu sách	thư điếm	
+192	水	nước	thủy	partial
+193	水果	hoa quả, trái cây	thủy quả	partial
+194	睡	ngủ	thụy	partial
+195	睡觉	đi ngủ, ngủ	thụy giác	
+196	说	nói	thuyết	partial
+197	说话	nói chuyện	thuyết thoại	
+198	四	bốn	tứ	partial
+199	岁	tuổi	tuế	partial
+200	他	anh ấy, ông ấy	tha	

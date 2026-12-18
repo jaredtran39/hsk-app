@@ -1,0 +1,38 @@
+rules_version = '2';
+// Luật bảo mật Firestore cho app HSK 汉语.
+// - Mỗi người chỉ đọc và ghi được dữ liệu dưới users/{uid} của chính mình.
+// - Chỉ email có trong collection "allowed" (mã tài liệu = email viết thường) mới dùng được app.
+//   Để mở cho ai cũng tự tạo tài khoản: đổi thân hàm isMember() thành "return signedIn();"
+//   và đặt allowSignup: true trong js/config.js.
+// - Mọi lần ghi phải kèm _t = thời điểm máy chủ (app dùng mốc này để đồng bộ theo phần thay đổi).
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function isMember() {
+      return signedIn() && request.auth.token.email != null
+        && exists(/databases/$(database)/documents/allowed/$(request.auth.token.email.lower()));
+    }
+    function isOwner(uid) { return isMember() && request.auth.uid == uid; }
+    function stamped() { return request.resource.data._t == request.time; }
+
+    // Danh sách người được mời: mỗi người chỉ xem được mục của chính mình. Chỉ sửa trong Firebase console.
+    match /allowed/{email} {
+      allow get: if signedIn() && request.auth.token.email != null && request.auth.token.email.lower() == email;
+      allow list, write: if false;
+    }
+
+    match /users/{uid} {
+      allow get: if isOwner(uid);
+      allow create, update: if isOwner(uid) && stamped();
+      allow delete: if false;
+
+      // Tiến độ: thẻ ôn tập, bản sửa nội dung, dữ liệu phụ, nhật ký học theo ngày
+      match /{coll}/{docId} {
+        allow read: if isOwner(uid) && coll in ['cards', 'overrides', 'kv', 'logdays'];
+        allow create, update: if isOwner(uid) && coll in ['cards', 'overrides', 'kv', 'logdays'] && stamped()
+          && request.resource.size() <= 8;
+        allow delete: if isOwner(uid) && coll in ['cards', 'overrides', 'kv', 'logdays'];
+      }
+    }
+  }
+}

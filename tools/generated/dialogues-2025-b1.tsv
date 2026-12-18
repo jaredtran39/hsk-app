@@ -1,0 +1,108 @@
+# Hội thoại ngắn cho bài Nghe và Nói, HSK 1–3 (đề cương 2025)
+# src=ai: Claude soạn ngày 2026-12-15, chưa có người kiểm. Từ trong câu không vượt cấp của hội thoại (kiểm bằng validate-data.mjs).
+# Dòng D: id, cấp, tiêu đề Việt. Dòng L: id, người nói (A/B), câu tiếng Trung, nghĩa Việt.
+# Dòng Q: id, câu hỏi (tiếng Việt), các phương án cách nhau bằng |, số thứ tự đáp án đúng (từ 0).
+D	d1-01	1	Hỏi tên
+L	d1-01	A	你好！你叫什么名字？	Chào bạn! Bạn tên là gì?
+L	d1-01	B	我叫小月。你呢？	Mình tên là Tiểu Nguyệt. Còn bạn?
+L	d1-01	A	我叫大明，我是学生。	Mình tên là Đại Minh, mình là học sinh.
+L	d1-01	B	我也是学生。	Mình cũng là học sinh.
+Q	d1-01	Người A tên là gì?	Đại Minh|Tiểu Nguyệt|Không nói tên	0
+Q	d1-01	Hai người làm nghề gì?	Đều là học sinh|Đều là giáo viên|Một người là bác sĩ	0
+D	d1-02	1	Mua táo
+L	d1-02	A	你好，苹果多少钱？	Chào anh, táo bao nhiêu tiền?
+L	d1-02	B	三块钱一个。	Ba đồng một quả.
+L	d1-02	A	我买五个。	Tôi mua năm quả.
+L	d1-02	B	好，十五块。	Được, mười lăm đồng.
+Q	d1-02	Một quả táo giá bao nhiêu?	Ba đồng|Năm đồng|Mười lăm đồng	0
+Q	d1-02	Người mua mua mấy quả?	Ba quả|Năm quả|Mười quả	1
+D	d1-03	1	Hẹn ngày mai
+L	d1-03	A	明天你去学校吗？	Ngày mai bạn có đến trường không?
+L	d1-03	B	不去，明天我在家。	Không, ngày mai mình ở nhà.
+L	d1-03	A	我能去你家吗？	Mình đến nhà bạn được không?
+L	d1-03	B	能！你几点来？	Được chứ! Mấy giờ bạn đến?
+L	d1-03	A	下午三点。	Ba giờ chiều.
+Q	d1-03	Ngày mai người B ở đâu?	Ở trường|Ở nhà|Ở bệnh viện	1
+Q	d1-03	Người A định đến lúc mấy giờ?	Ba giờ sáng|Ba giờ chiều|Năm giờ chiều	1
+D	d1-04	1	Gia đình
+L	d1-04	A	你家有几口人？	Nhà bạn có mấy người?
+L	d1-04	B	四口人：爸爸、妈妈、哥哥和我。	Bốn người: bố, mẹ, anh trai và mình.
+L	d1-04	A	你哥哥做什么工作？	Anh trai bạn làm nghề gì?
+L	d1-04	B	他是医生。	Anh ấy là bác sĩ.
+Q	d1-04	Nhà người B có mấy người?	Ba người|Bốn người|Năm người	1
+Q	d1-04	Anh trai của B làm nghề gì?	Giáo viên|Bác sĩ|Học sinh	1
+D	d1-05	1	Ăn gì
+L	d1-05	A	现在十二点了，你想吃什么？	Mười hai giờ rồi, bạn muốn ăn gì?
+L	d1-05	B	我想吃米饭。你呢？	Mình muốn ăn cơm. Còn bạn?
+L	d1-05	A	我也吃米饭，还要喝茶。	Mình cũng ăn cơm, còn muốn uống trà nữa.
+Q	d1-05	Người B muốn ăn gì?	Mì|Cơm|Táo	1
+Q	d1-05	Người A còn muốn uống gì?	Nước|Trà|Sữa	1
+D	d2-01	2	Đến muộn
+L	d2-01	A	你今天怎么来晚了？	Sao hôm nay bạn đến muộn vậy?
+L	d2-01	B	路上车太多了，我走了一个小时。	Trên đường xe nhiều quá, mình đi mất một tiếng.
+L	d2-01	A	下次早点儿出门吧。	Lần sau ra khỏi nhà sớm hơn một chút nhé.
+L	d2-01	B	好的，我知道了。	Được, mình biết rồi.
+Q	d2-01	Vì sao người B đến muộn?	Ngủ dậy muộn|Trên đường nhiều xe|Quên giờ	1
+Q	d2-01	Người B đi đường mất bao lâu?	Nửa tiếng|Một tiếng|Hai tiếng	1
+D	d2-02	2	Đi khám bệnh
+L	d2-02	A	你身体怎么样？	Bạn thấy trong người thế nào?
+L	d2-02	B	不太好，我觉得很累。	Không khỏe lắm, mình thấy rất mệt.
+L	d2-02	A	你去医院了吗？	Bạn đi bệnh viện chưa?
+L	d2-02	B	还没有，我想在家休息一下。	Chưa, mình muốn ở nhà nghỉ một chút.
+Q	d2-02	Người B cảm thấy thế nào?	Rất mệt|Rất vui|Rất đói	0
+Q	d2-02	Người B đã đi bệnh viện chưa?	Đi rồi|Chưa đi|Đang ở bệnh viện	1
+D	d2-03	2	Thời tiết
+L	d2-03	A	明天天气怎么样？	Thời tiết ngày mai thế nào?
+L	d2-03	B	明天会下雨。	Ngày mai sẽ mưa.
+L	d2-03	A	那我们别出去了，在家看电影吧。	Vậy chúng ta đừng ra ngoài nữa, ở nhà xem phim đi.
+L	d2-03	B	好啊！	Được đấy!
+Q	d2-03	Thời tiết ngày mai thế nào?	Trời nắng|Trời mưa|Trời lạnh	1
+Q	d2-03	Cuối cùng họ định làm gì?	Ra ngoài chơi|Ở nhà xem phim|Đi mua sắm	1
+D	d2-04	2	Hỏi đường
+L	d2-04	A	请问，火车站在哪儿？	Xin hỏi, ga tàu hỏa ở đâu?
+L	d2-04	B	往前走，看到医院往右走。	Đi thẳng về phía trước, thấy bệnh viện thì rẽ phải.
+L	d2-04	A	远不远？	Có xa không?
+L	d2-04	B	不远，走一会儿就到了。	Không xa, đi bộ một lúc là đến.
+Q	d2-04	Người A muốn đi đâu?	Sân bay|Ga tàu hỏa|Bệnh viện	1
+Q	d2-04	Ga tàu hỏa có xa không?	Không xa|Rất xa|Phải đi taxi	0
+D	d2-05	2	Sinh nhật
+L	d2-05	A	下个星期六是我的生日。	Thứ Bảy tuần sau là sinh nhật mình.
+L	d2-05	B	真的吗？你想要什么？	Thật à? Bạn muốn gì?
+L	d2-05	A	我想要一本中文书。	Mình muốn một quyển sách tiếng Trung.
+L	d2-05	B	没问题，我给你买。	Không thành vấn đề, mình mua cho bạn.
+Q	d2-05	Sinh nhật người A vào ngày nào?	Thứ Bảy tuần này|Thứ Bảy tuần sau|Chủ nhật tuần sau	1
+Q	d2-05	Người A muốn gì?	Một quyển sách tiếng Trung|Một chiếc điện thoại|Một bó hoa	0
+D	d3-01	3	Tìm nhà
+L	d3-01	A	我想在公司附近找一个房子。	Tôi muốn tìm một căn nhà gần công ty.
+L	d3-01	B	你对房子有什么要求？	Anh có yêu cầu gì về căn nhà?
+L	d3-01	A	最好安静一点儿，离地铁站近。	Tốt nhất là yên tĩnh một chút, gần ga tàu điện ngầm.
+L	d3-01	B	这个房子不错，但是有点儿贵。	Căn này khá tốt, nhưng hơi đắt.
+Q	d3-01	Người A muốn tìm nhà ở đâu?	Gần công ty|Gần trường học|Gần công viên	0
+Q	d3-01	Căn nhà người B giới thiệu có điểm gì chưa tốt?	Hơi ồn|Hơi đắt|Hơi xa	1
+D	d3-02	3	Kế hoạch mùa hè
+L	d3-02	A	今年夏天你有什么打算？	Mùa hè năm nay bạn có dự định gì?
+L	d3-02	B	我打算跟朋友一起去南方旅游。	Mình định đi du lịch miền Nam cùng bạn bè.
+L	d3-02	A	你们准备怎么去？	Các bạn định đi bằng gì?
+L	d3-02	B	坐飞机太贵了，我们决定坐火车。	Đi máy bay đắt quá, bọn mình quyết định đi tàu hỏa.
+Q	d3-02	Người B định đi du lịch với ai?	Với gia đình|Với bạn bè|Một mình	1
+Q	d3-02	Họ quyết định đi bằng gì?	Máy bay|Tàu hỏa|Xe buýt	1
+D	d3-03	3	Học tiếng Trung
+L	d3-03	A	你的汉语说得越来越好了。	Tiếng Trung của bạn nói ngày càng giỏi rồi.
+L	d3-03	B	谢谢！我每天都练习一个小时。	Cảm ơn! Ngày nào mình cũng luyện một tiếng.
+L	d3-03	A	你觉得什么最难？	Bạn thấy cái gì khó nhất?
+L	d3-03	B	我觉得写汉字最难，经常忘记怎么写。	Mình thấy viết chữ Hán khó nhất, hay quên cách viết.
+Q	d3-03	Mỗi ngày người B luyện bao lâu?	Nửa tiếng|Một tiếng|Hai tiếng	1
+Q	d3-03	Người B thấy phần nào khó nhất?	Nghe|Nói|Viết chữ Hán	2
+D	d3-04	3	Ở nhà hàng
+L	d3-04	A	服务员，我们点的菜怎么还没上？	Anh phục vụ ơi, món chúng tôi gọi sao vẫn chưa ra?
+L	d3-04	B	对不起，今天客人比较多，请再等五分钟。	Xin lỗi, hôm nay khách khá đông, xin đợi thêm năm phút.
+L	d3-04	A	好吧，先给我们拿两瓶水。	Thôi được, mang cho chúng tôi hai chai nước trước.
+Q	d3-04	Vì sao món ăn chưa ra?	Bếp hỏng|Hôm nay khách đông|Nhân viên quên	1
+Q	d3-04	Khách gọi thêm gì trong lúc chờ?	Hai chai nước|Hai cốc trà|Một bát cơm	0
+D	d3-05	3	Mượn sách
+L	d3-05	A	你借我的那本书看完了吗？	Quyển sách bạn mượn của mình đọc xong chưa?
+L	d3-05	B	还没呢，最近工作太忙了。	Chưa, dạo này công việc bận quá.
+L	d3-05	A	没关系，你慢慢看。	Không sao, bạn cứ đọc từ từ.
+L	d3-05	B	我周末一定看完，然后还给你。	Cuối tuần mình nhất định đọc xong rồi trả bạn.
+Q	d3-05	Vì sao người B chưa đọc xong?	Sách khó quá|Dạo này bận việc|Làm mất sách	1
+Q	d3-05	Khi nào người B sẽ trả sách?	Ngày mai|Cuối tuần|Tháng sau	1

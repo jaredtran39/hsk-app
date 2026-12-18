@@ -1,0 +1,101 @@
+# index	entry	vi	hanViet	hvMatch (same|partial|trap|để trống)	src=ai
+201	他们	họ	tha môn	
+202	它	nó (đồ vật, con vật)	tha	
+203	它们	chúng nó (đồ vật, con vật)	tha môn	
+204	她	cô ấy, bà ấy	tha	
+205	她们	các cô ấy, họ (nữ)	tha môn	
+206	太	quá, lắm	thái	partial
+207	天	ngày; trời	thiên	partial
+208	天气	thời tiết	thiên khí	partial
+209	听	nghe	thính	partial
+210	听见	nghe thấy	thính kiến	
+211	同学	bạn học	đồng học	partial
+212	外	ngoài	ngoại	partial
+213	外边	bên ngoài	ngoại biên	partial
+214	玩	chơi	ngoạn	partial
+215	晚	muộn; tối	vãn	partial
+216	晚饭	bữa tối	vãn phạn	
+217	晚上	buổi tối	vãn thượng	
+218	喂1	a lô (nghe điện thoại); này	úy	
+219	问	hỏi	vấn	partial
+220	问题	vấn đề; câu hỏi	vấn đề	same
+221	我	tôi	ngã	trap
+222	我们	chúng tôi, chúng ta	ngã môn	
+223	五	năm (số 5)	ngũ	partial
+224	午饭	bữa trưa	ngọ phạn	
+225	喜欢	thích	hỉ hoan	partial
+226	下	dưới; xuống	hạ	partial
+227	下班	tan làm	hạ ban	
+228	下课	tan học, hết giờ học	hạ khóa	
+229	下午	buổi chiều	hạ ngọ	partial
+230	下雨	mưa	hạ vũ	partial
+231	先生	ông, ngài; chồng	tiên sinh	partial
+232	现在	bây giờ, hiện tại	hiện tại	same
+233	想	muốn; nghĩ; nhớ	tưởng	partial
+234	小	nhỏ, bé	tiểu	partial
+235	小朋友	bạn nhỏ, các em nhỏ	tiểu bằng hữu	partial
+236	小时	giờ, tiếng (đơn vị thời gian)	tiểu thời	
+237	小学	tiểu học	tiểu học	same
+238	小学生	học sinh tiểu học	tiểu học sinh	partial
+239	些	một vài, một số	ta	
+240	写	viết	tả	partial
+241	谢谢	cảm ơn	tạ tạ	partial
+242	新	mới	tân	partial
+243	星期	tuần, tuần lễ	tinh kỳ	
+244	星期日	chủ nhật	tinh kỳ nhật	
+245	星期天	chủ nhật	tinh kỳ thiên	
+246	休息	nghỉ ngơi	hưu tức	partial
+247	学	học	học	same
+248	学生	học sinh	học sinh	same
+249	学习	học tập	học tập	same
+250	学校	trường học	học hiệu	partial
+251	雪	tuyết	tuyết	same
+252	要	muốn; cần; sẽ	yếu	trap
+253	也	cũng	dã	
+254	一	một	nhất	partial
+255	一半	một nửa	nhất bán	trap
+256	一点儿	một chút	nhất điểm nhi	
+257	一下	một chút, một lát; thử	nhất hạ	
+258	一些	một ít, một vài	nhất ta	
+259	衣服	quần áo	y phục	same
+260	医生	bác sĩ	y sinh	partial
+261	医院	bệnh viện	y viện	partial
+262	椅子	ghế	ỷ tử	
+263	有	có	hữu	partial
+264	有的	có (cái), một số	hữu đích	
+265	有点儿	hơi, có chút	hữu điểm nhi	
+266	有些	có một số; hơi	hữu ta	
+267	雨	mưa	vũ	partial
+268	元	đồng (đơn vị tiền), nhân dân tệ	nguyên	partial
+269	月	tháng; mặt trăng	nguyệt	partial
+270	再	lại, nữa	tái	partial
+271	再见	tạm biệt	tái kiến	partial
+272	在	ở; đang	tại	partial
+273	早	sớm	tảo	partial
+274	早饭	bữa sáng	tảo phạn	
+275	早上	buổi sáng	tảo thượng	
+276	怎么	thế nào, sao	chẩm ma	
+277	怎么样	như thế nào	chẩm ma dạng	
+278	找	tìm	trảo	
+279	这	này, đây	giá	
+280	这边	bên này	giá biên	
+281	这个	cái này	giá cá	
+282	这里	ở đây	giá lý	
+283	这儿	ở đây	giá nhi	
+284	这些	những ... này	giá ta	
+285	真	thật, thực sự	chân	partial
+286	正在	đang	chính tại	
+287	只	con, chiếc (lượng từ)	chích	
+288	知道	biết	tri đạo	partial
+289	中国	Trung Quốc	Trung Quốc	same
+290	中文	tiếng Trung	Trung văn	partial
+291	中午	buổi trưa	trung ngọ	partial
+292	中学	trung học	trung học	same
+293	中学生	học sinh trung học	trung học sinh	partial
+294	住	ở, sống	trú	partial
+295	桌子	cái bàn	trác tử	
+296	字	chữ	tự	partial
+297	昨天	hôm qua	tạc thiên	
+298	坐	ngồi; đi (xe, tàu)	tọa	partial
+299	做	làm	tố	
+300	做饭	nấu cơm	tố phạn	

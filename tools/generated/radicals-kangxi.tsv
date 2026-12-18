@@ -1,0 +1,216 @@
+# 214 bộ thủ Khang Hy. Số thứ tự, chữ bộ và số nét theo thứ tự chuẩn của từ điển Khang Hy; tên Hán Việt, nghĩa tiếng Việt và dạng biến thể giản thể do AI soạn, cần kiểm.
+# cột: số	bộ	biến thể (|)	pinyin	tên Hán Việt	nghĩa	số nét
+1	一		yī	Nhất	một	1
+2	丨		gǔn	Cổn	nét sổ	1
+3	丶		zhǔ	Chủ	điểm, chấm	1
+4	丿		piě	Phiệt	nét phẩy	1
+5	乙	乚|乛	yǐ	Ất	can Ất, móc câu	1
+6	亅		jué	Quyết	nét sổ móc	1
+7	二		èr	Nhị	hai	2
+8	亠		tóu	Đầu	nắp, đầu	2
+9	人	亻	rén	Nhân	người	2
+10	儿		ér	Nhân (đi)	chân người	2
+11	入		rù	Nhập	vào	2
+12	八	丷	bā	Bát	tám	2
+13	冂		jiōng	Quynh	vùng ngoài xa	2
+14	冖		mì	Mịch	trùm, che	2
+15	冫		bīng	Băng	băng, nước đá	2
+16	几		jī	Kỷ	ghế dựa	2
+17	凵		kǎn	Khảm	há miệng	2
+18	刀	刂|⺈	dāo	Đao	dao	2
+19	力		lì	Lực	sức	2
+20	勹		bāo	Bao	bao bọc	2
+21	匕		bǐ	Chủy	cái thìa	2
+22	匚		fāng	Phương	tủ đựng	2
+23	匸		xì	Hệ	che đậy	2
+24	十		shí	Thập	mười	2
+25	卜	⺊	bǔ	Bốc	xem bói	2
+26	卩	㔾	jié	Tiết	đốt tre	2
+27	厂		hàn	Hán	sườn núi	2
+28	厶		sī	Khư	riêng tư	2
+29	又		yòu	Hựu	lại, tay	2
+30	口		kǒu	Khẩu	miệng	3
+31	囗		wéi	Vi	vây quanh	3
+32	土		tǔ	Thổ	đất	3
+33	士		shì	Sĩ	kẻ sĩ	3
+34	夂		zhǐ	Truy	đến sau	3
+35	夊		suī	Tuy	đi chậm	3
+36	夕		xī	Tịch	đêm tối	3
+37	大		dà	Đại	to lớn	3
+38	女		nǚ	Nữ	phụ nữ	3
+39	子		zǐ	Tử	con	3
+40	宀		mián	Miên	mái nhà	3
+41	寸		cùn	Thốn	tấc	3
+42	小	⺌|⺍	xiǎo	Tiểu	nhỏ	3
+43	尢	尣	wāng	Uông	yếu đuối	3
+44	尸		shī	Thi	thây người	3
+45	屮		chè	Triệt	mầm non	3
+46	山		shān	Sơn	núi	3
+47	巛	川	chuān	Xuyên	sông ngòi	3
+48	工		gōng	Công	người thợ	3
+49	己	已|巳	jǐ	Kỷ	bản thân	3
+50	巾		jīn	Cân	khăn	3
+51	干		gān	Can	thiên can	3
+52	幺		yāo	Yêu	nhỏ	3
+53	广		guǎng	Nghiễm	mái nhà	3
+54	廴		yǐn	Dẫn	bước dài	3
+55	廾		gǒng	Củng	chắp tay	3
+56	弋		yì	Dặc	bắn	3
+57	弓		gōng	Cung	cây cung	3
+58	彐	彑	jì	Kệ	đầu con nhím	3
+59	彡		shān	Sam	lông tóc dài	3
+60	彳		chì	Xích	bước chân trái	3
+61	心	忄|⺗	xīn	Tâm	tim	4
+62	戈		gē	Qua	giáo	4
+63	戶	户	hù	Hộ	cửa một cánh	4
+64	手	扌	shǒu	Thủ	tay	4
+65	支		zhī	Chi	cành	4
+66	攴	攵	pū	Phộc	đánh khẽ	4
+67	文		wén	Văn	văn vẻ	4
+68	斗		dǒu	Đẩu	cái đấu	4
+69	斤		jīn	Cân	cái rìu	4
+70	方		fāng	Phương	vuông	4
+71	无	旡	wú	Vô	không	4
+72	日		rì	Nhật	mặt trời	4
+73	曰		yuē	Viết	nói rằng	4
+74	月		yuè	Nguyệt	tháng, trăng	4
+75	木		mù	Mộc	cây	4
+76	欠		qiàn	Khiếm	khiếm khuyết	4
+77	止		zhǐ	Chỉ	dừng lại	4
+78	歹	歺	dǎi	Đãi	xấu	4
+79	殳		shū	Thù	binh khí dài	4
+80	毋	母	wú	Vô	chớ, đừng	4
+81	比		bǐ	Tỷ	so sánh	4
+82	毛		máo	Mao	lông	4
+83	氏		shì	Thị	họ	4
+84	气		qì	Khí	hơi	4
+85	水	氵|氺	shuǐ	Thủy	nước	4
+86	火	灬	huǒ	Hỏa	lửa	4
+87	爪	爫	zhǎo	Trảo	móng vuốt	4
+88	父		fù	Phụ	cha	4
+89	爻		yáo	Hào	hào âm dương	4
+90	爿	丬	qiáng	Tường	mảnh gỗ	4
+91	片		piàn	Phiến	mảnh	4
+92	牙		yá	Nha	răng	4
+93	牛	牜	niú	Ngưu	trâu bò	4
+94	犬	犭	quǎn	Khuyển	chó	4
+95	玄		xuán	Huyền	đen huyền	5
+96	玉	王	yù	Ngọc	ngọc	5
+97	瓜		guā	Qua	quả dưa	5
+98	瓦		wǎ	Ngõa	ngói	5
+99	甘		gān	Cam	ngọt	5
+100	生		shēng	Sinh	sinh đẻ	5
+101	用		yòng	Dụng	dùng	5
+102	田		tián	Điền	ruộng	5
+103	疋	⺪	pǐ	Thất	đơn vị đo vải, chân	5
+104	疒		nè	Nạch	bệnh tật	5
+105	癶		bō	Bát	gạt ngược lại	5
+106	白		bái	Bạch	trắng	5
+107	皮		pí	Bì	da	5
+108	皿		mǐn	Mãnh	bát dĩa	5
+109	目		mù	Mục	mắt	5
+110	矛		máo	Mâu	cây mâu	5
+111	矢		shǐ	Thỉ	mũi tên	5
+112	石		shí	Thạch	đá	5
+113	示	礻	shì	Thị	thần đất, chỉ bảo	5
+114	禸		róu	Nhựu	vết chân thú	5
+115	禾		hé	Hòa	lúa	5
+116	穴		xué	Huyệt	hang lỗ	5
+117	立		lì	Lập	đứng	5
+118	竹	⺮	zhú	Trúc	tre	6
+119	米		mǐ	Mễ	gạo	6
+120	糸	纟|糹	mì	Mịch	sợi tơ	6
+121	缶		fǒu	Phẫu	đồ sành	6
+122	网	罒|⺲	wǎng	Võng	lưới	6
+123	羊	⺶|⺷	yáng	Dương	dê	6
+124	羽		yǔ	Vũ	lông vũ	6
+125	老	耂	lǎo	Lão	già	6
+126	而		ér	Nhi	mà, và	6
+127	耒		lěi	Lỗi	cái cày	6
+128	耳		ěr	Nhĩ	tai	6
+129	聿		yù	Duật	cây bút	6
+130	肉	⺼	ròu	Nhục	thịt	6
+131	臣		chén	Thần	bề tôi	6
+132	自		zì	Tự	tự bản thân	6
+133	至		zhì	Chí	đến	6
+134	臼		jiù	Cữu	cái cối	6
+135	舌		shé	Thiệt	lưỡi	6
+136	舛		chuǎn	Suyễn	sai lầm	6
+137	舟		zhōu	Chu	thuyền	6
+138	艮		gèn	Cấn	quẻ Cấn, dừng	6
+139	色		sè	Sắc	màu sắc	6
+140	艸	艹	cǎo	Thảo	cỏ	6
+141	虍		hū	Hô	vằn hổ	6
+142	虫		chóng	Trùng	sâu bọ	6
+143	血		xuè	Huyết	máu	6
+144	行		xíng	Hành	đi	6
+145	衣	衤	yī	Y	áo	6
+146	襾	覀|西	yà	Á	che đậy	6
+147	見	见	jiàn	Kiến	thấy	7
+148	角		jiǎo	Giác	sừng	7
+149	言	讠|訁	yán	Ngôn	lời nói	7
+150	谷		gǔ	Cốc	khe nước	7
+151	豆		dòu	Đậu	hạt đậu	7
+152	豕		shǐ	Thỉ	con heo	7
+153	豸		zhì	Trãi	loài sâu không chân	7
+154	貝	贝	bèi	Bối	vỏ sò	7
+155	赤		chì	Xích	màu đỏ	7
+156	走		zǒu	Tẩu	chạy	7
+157	足	⻊	zú	Túc	chân	7
+158	身		shēn	Thân	thân thể	7
+159	車	车	chē	Xa	xe	7
+160	辛		xīn	Tân	cay	7
+161	辰		chén	Thần	thìn	7
+162	辵	辶	chuò	Sước	chợt bước đi chợt dừng	7
+163	邑	阝	yì	Ấp	vùng đất, thành (阝 bên phải)	7
+164	酉		yǒu	Dậu	dậu, rượu	7
+165	釆		biàn	Biện	phân biệt	7
+166	里		lǐ	Lý	dặm, làng	7
+167	金	钅|釒	jīn	Kim	kim loại	8
+168	長	长	cháng	Trường	dài	8
+169	門	门	mén	Môn	cửa hai cánh	8
+170	阜	阝	fù	Phụ	đống đất, gò (阝 bên trái)	8
+171	隶		lì	Đãi	kịp, đến	8
+172	隹		zhuī	Chuy	chim đuôi ngắn	8
+173	雨		yǔ	Vũ	mưa	8
+174	青	靑	qīng	Thanh	xanh	8
+175	非		fēi	Phi	không phải	8
+176	面		miàn	Diện	mặt	9
+177	革		gé	Cách	da thú	9
+178	韋	韦	wéi	Vi	da đã thuộc	9
+179	韭		jiǔ	Phỉ	rau hẹ	9
+180	音		yīn	Âm	âm thanh	9
+181	頁	页	yè	Hiệt	đầu, trang	9
+182	風	风	fēng	Phong	gió	9
+183	飛	飞	fēi	Phi	bay	9
+184	食	饣|飠	shí	Thực	ăn	9
+185	首		shǒu	Thủ	đầu	9
+186	香		xiāng	Hương	thơm	9
+187	馬	马	mǎ	Mã	ngựa	10
+188	骨		gǔ	Cốt	xương	10
+189	高		gāo	Cao	cao	10
+190	髟		biāo	Bưu	tóc dài	10
+191	鬥		dòu	Đấu	chống nhau	10
+192	鬯		chàng	Sưởng	rượu nếp	10
+193	鬲		lì	Cách	cái đỉnh	10
+194	鬼		guǐ	Quỷ	quỷ	10
+195	魚	鱼	yú	Ngư	cá	11
+196	鳥	鸟	niǎo	Điểu	chim	11
+197	鹵	卤	lǔ	Lỗ	đất mặn	11
+198	鹿		lù	Lộc	con hươu	11
+199	麥	麦	mài	Mạch	lúa mạch	11
+200	麻		má	Ma	cây gai	11
+201	黃	黄	huáng	Hoàng	màu vàng	12
+202	黍		shǔ	Thử	lúa nếp	12
+203	黑		hēi	Hắc	màu đen	12
+204	黹		zhǐ	Chỉ	may vá	12
+205	黽	黾	mǐn	Mãnh	con ếch	13
+206	鼎		dǐng	Đỉnh	cái đỉnh	13
+207	鼓		gǔ	Cổ	cái trống	13
+208	鼠		shǔ	Thử	con chuột	13
+209	鼻		bí	Tỵ	mũi	14
+210	齊	齐	qí	Tề	ngang bằng	14
+211	齒	齿	chǐ	Xỉ	răng	15
+212	龍	龙	lóng	Long	rồng	16
+213	龜	龟	guī	Quy	con rùa	16
+214	龠		yuè	Dược	sáo ba lỗ	17
