@@ -3,6 +3,7 @@
 // Cách lấy cấu hình: xem HUONG-DAN-CAI-DAT.md, bước 2.
 window.HSK = window.HSK || {};
 HSK.config = {
+  firebase: {
   apiKey: "AIzaSyD92LLL719o6a7uI2WxEpFv9e2I7BYhE9s",
   authDomain: "hsk-app-50a29.firebaseapp.com",
   projectId: "hsk-app-50a29",
