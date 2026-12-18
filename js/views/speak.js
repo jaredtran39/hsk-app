@@ -229,7 +229,7 @@
     var L = H.settings.get('level');
     el.innerHTML = micNotice() +
       '<div class="card"><div class="row"><h2 style="margin:0">Luyện nói HSK ' + L + '</h2><span class="spacer"></span>' + H.art.svg('bird', 56) + '</div>' +
-      '<div class="grid" style="margin-top:.6rem">' + Object.keys(MODES).map(function (k) {
+      '<div class="grid menu-grid" style="margin-top:.6rem">' + Object.keys(MODES).map(function (k) {
         var m = MODES[k], off = m.min && L < m.min;
         return off ? '<span class="btn" aria-disabled="true" style="opacity:.55" title="Có từ HSK ' + m.min + '">' + m.name + ' (từ HSK ' + m.min + ')</span>'
           : '<a class="btn" href="#/speak?m=' + k + '" title="' + u.esc(m.desc) + '">' + m.name + '</a>';

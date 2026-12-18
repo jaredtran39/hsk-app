@@ -25,6 +25,18 @@ Khi mở qua https (ví dụ GitHub Pages) hoặc `http://localhost`, trình duy
 
 Đăng lên GitHub Pages và bật tài khoản: làm theo `HUONG-DAN-CAI-DAT.md`, từng bước một. Sau mỗi lần sửa code hoặc build lại dữ liệu, chạy `node tools/build-sw.mjs` để service worker đổi phiên bản và tải bản mới.
 
+## Dùng trên máy tính bảng và điện thoại
+
+Giao diện ưu tiên máy tính bảng (iPad, tablet Android), sau đó tới điện thoại. Toàn bộ phần này nằm trong `css/responsive.css`, nạp sau cùng.
+
+- Tablet dọc (khoảng 768–834 px): thanh điều hướng dưới, chữ và nút lớn hơn.
+- Tablet ngang và máy tính (từ 900 px): cột điều hướng bên trái, nội dung rộng tới khoảng 1060 px. Thẻ ôn khi lật chia hai cột (mặt trước bên trái, đáp án bên phải). Trang chủ, danh sách từ, Cài đặt, Thống kê, menu Nghe và Nói dùng hai cột.
+- Điện thoại nằm ngang: cũng dùng cột điều hướng trái để giữ chiều cao cho nội dung.
+- Khi ôn thẻ, nút Lật thẻ, nút chấm điểm và nút "Bắt đầu học từ này" dính ở đáy màn hình, luôn trong tầm ngón cái.
+- Khung tập viết to (tới 420–460 px trên tablet), chặn cuộn trang khi viết bằng ngón tay hoặc bút.
+- Trên máy cảm ứng: nút cao tối thiểu 48 px, ẩn gợi ý phím tắt (Space, Enter, 1–4), không tự mở bàn phím ảo; khi đang gõ thì ẩn thanh điều hướng dưới để ô nhập không bị che.
+- Tôn trọng vùng an toàn (tai thỏ, thanh home) và `dvh` cho Safari.
+
 ## Tài khoản và đồng bộ tiến trình
 
 App có hai chế độ, chọn bằng `js/config.js`:
@@ -56,7 +68,7 @@ Thêm bước nâng cấp dữ liệu khi sửa app: tăng `CURRENT` trong `js/c
 - Nghe: thanh của âm tiết đơn, tổ hợp thanh từ hai âm tiết, nghe chọn từ, nghe gõ pinyin, chính tả câu (gõ chữ Hán hoặc pinyin, hoặc xếp ô chữ), 15 hội thoại ngắn có câu hỏi (hai giọng nếu máy có hai giọng zh).
 - Đọc (Giai đoạn 2): 63 bài đọc phân cấp HSK 1–3 từ kho hsk30, bật tắt pinyin trên đầu chữ, dịch Việt hoặc Anh, nghe từng câu hoặc cả bài, chạm từ để tra (pinyin, Hán Việt, nghĩa, thêm vào ôn tập), gạch chân chấm từ vượt cấp đang học. Bài tập tạo từ chính bài: hiểu nghĩa câu, điền từ, sắp xếp câu. Trang phân tích văn bản: dán đoạn bất kỳ, app tách từ, tô theo cấp, ước tính cấp.
 - Nói (Giai đoạn 2): nhại theo từ và câu (ghi âm, nghe lại, nghe xen kẽ mẫu và bạn, đường cao độ trên thang Chao có tính biến điệu), đọc to có nhận dạng giọng nói và so từng âm tiết, trả lời ngắn theo hội thoại, nói từ từ khoá (từ HSK 3). Giữ bản ghi gần nhất của mỗi mục, tối đa 50 bản.
-- Hình minh hoạ 2D tự vẽ theo lối bích hoạ Trung Hoa (màu khoáng son, chu sa, lam, lục, viền vàng, mây tường vân): 15 hình con vật, cây cối, hoa quả và một cảnh núi non có gấu trúc, trúc, hạc ở trang chủ, màn hình trống, cuối buổi học, thẻ và trang của từ về con vật, cây cối. Nền mây tường vân trôi, lá bạch quả và hoa mai rơi nhẹ, tắt được trong Cài đặt, tự dừng khi máy bật giảm chuyển động.
+- Hình minh hoạ 2D tự vẽ theo lối tranh màu nước (màu loang trên giấy ngà, mép màu đậm khi khô, vân giấy, nét chì nâu mảnh): 15 hình con vật, cây cối, hoa quả và một cảnh núi non có gấu trúc, trúc, hạc ở trang chủ, màn hình trống, cuối buổi học, thẻ và trang của từ về con vật, cây cối. Hiệu ứng màu nước làm bằng ba bộ lọc SVG khai báo một lần trong trang (`#wc-defs` trong `js/ui/art.js`), không dùng ảnh. Ở chế độ tối, hình vẫn nằm trên mảng giấy sáng. Nền có mây loang trôi, lá và cánh hoa màu nước rơi nhẹ, tắt được trong Cài đặt, tự dừng khi máy bật giảm chuyển động.
 - Thống kê (Giai đoạn 3): tiến độ từng cấp (đã học, đang nhớ, thuộc), tỷ lệ nhớ 30 ngày, số thẻ đến hạn 7 ngày tới, thời gian học theo ngày, kết quả theo kỹ năng, các cặp thanh hay nghe nhầm.
 - Cài đặt: chuẩn, cấp (HSK 1 đến HSK 7–9), số từ mới mỗi ngày, loại thẻ, kiểu pinyin, màu thanh điệu, giao diện sáng tối, cỡ chữ Hán, giọng đọc, tốc độ, xuất nhập, xóa dữ liệu.
 
@@ -67,7 +79,7 @@ Dữ liệu nguồn chỉ đọc. Sửa nghĩa, âm Hán Việt, nhãn, câu g�
 ```
 index.html
 manifest.webmanifest, sw.js, icons/   cài app (PWA)
-css/        theme.css (biến màu, sáng tối), base.css, layout.css, components.css
+css/        theme.css (biến màu, sáng tối), base.css, layout.css, components.css, art.css, study.css, responsive.css (tablet, điện thoại, cảm ứng)
 js/config.js  cấu hình Firebase (null = không tài khoản), allowSignup
 js/core/    util, settings, schema (phiên bản dữ liệu, bước nâng cấp), store (IndexedDB, hàng chờ, sao lưu), srs (SM-2, tách riêng để thay bằng FSRS), data, deck, app (router, khung)
 js/cloud/   cloud.js (đăng nhập, gọi Firestore), sync.js (đồng bộ hai chiều)
@@ -168,4 +180,4 @@ Chi tiết trong `tools/coverage-report.md`. Tóm tắt:
 - Bài tập Đọc và chính tả tạo tự động từ câu có sẵn; phương án nhiễu của bài điền từ chọn theo cùng từ loại nên đôi khi vẫn hợp nghĩa.
 - Đề cương 2025 ghi pinyin có biến điệu của 一 và 不 (yíbàn, bú kèqi); dữ liệu giữ nguyên như nguồn.
 - Chất lượng giọng đọc phụ thuộc giọng zh cài trong máy. Giọng máy có thể đọc sai thanh với chữ đa âm.
-- Đã chạy thử mọi màn hình bằng trình duyệt giả lập (jsdom): không lỗi console. Hình minh hoạ kiểu bích hoạ mới chỉ kiểm là SVG hợp lệ, chưa xem bằng mắt trên trình duyệt thật. Chưa thử trên trình duyệt thật; phần ghi âm, cao độ và nhận dạng giọng nói cần kiểm tay trên Chrome hoặc Edge qua `localhost`.
+- Đã chạy thử mọi màn hình bằng trình duyệt giả lập (jsdom): không lỗi console. Hình minh hoạ màu nước đã xem qua ảnh chụp bằng WebKit (engine của Safari) ở tablet, điện thoại, sáng và tối; chưa xem trên iPad thật. Chưa thử trên trình duyệt thật; phần ghi âm, cao độ và nhận dạng giọng nói cần kiểm tay trên Chrome hoặc Edge qua `localhost`.

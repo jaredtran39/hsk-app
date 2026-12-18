@@ -1,9 +1,13 @@
-/* Hình minh hoạ kiểu bích hoạ (nền vữa, màu khoáng) và nền chuyển động nhẹ */
-:root { --art-bg: #efe0bf; --art-ink: #3a2a1f; --cloud: #f3e7cc; --cloud-line: #c9a24a; }
-:root[data-theme="dark"] { --art-bg: #e3cfa6; --cloud: #3d3a36; --cloud-line: #8a7448; }
-@media (prefers-color-scheme: dark) { :root[data-theme="auto"] { --art-bg: #e3cfa6; --cloud: #3d3a36; --cloud-line: #8a7448; } }
+/* Hình minh hoạ kiểu màu nước (giấy ngà, màu loang) và nền chuyển động nhẹ.
+   Ở chế độ tối, hình vẫn vẽ trên nền giấy sáng để màu không bị chìm. */
+:root { --art-bg: #fbf5e8; --art-wash: #eadcc0; --art-ink: #6b5442; --cloud: #ffffff; }
+:root[data-theme="dark"] { --art-bg: #efe6d2; --art-wash: #c9b994; --cloud: #4a4a45; }
+@media (prefers-color-scheme: dark) { :root[data-theme="auto"] { --art-bg: #efe6d2; --art-wash: #c9b994; --cloud: #4a4a45; } }
+.wc-line { opacity: .6; }
+.wc-line * { fill: none !important; }
+.wc-line [stroke]:not([stroke="var(--art-ink)"]):not([stroke="none"]) { stroke: none; }
 .art { display: block; margin: 0 auto; max-width: 100%; height: auto; }
-.art-hero { border-radius: 14px; overflow: hidden; margin: -.25rem 0 .75rem; }
+.art-hero { border-radius: 14px; overflow: hidden; margin: -.25rem 0 .75rem; background: var(--art-bg); }
 .art-side { float: right; margin: 0 0 .25rem .5rem; }
 .done-card { text-align: center; }
 .done-card .art { margin-bottom: .5rem; animation: art-pop .5s ease-out; }
@@ -15,7 +19,7 @@
 #bg-motion svg { display: block; }
 #bg-motion .bg-cloud { color: var(--cloud); }
 .app { position: relative; z-index: 1; }
-.bg-cloud { position: absolute; left: 0; opacity: .7; animation-name: bg-cloud; animation-timing-function: linear; animation-iteration-count: infinite; will-change: transform; }
+.bg-cloud { position: absolute; left: 0; opacity: .75; animation-name: bg-cloud; animation-timing-function: linear; animation-iteration-count: infinite; will-change: transform; }
 .bg-fall { position: absolute; top: 0; width: 18px; height: 18px; opacity: .42; animation-name: bg-fall; animation-timing-function: linear; animation-iteration-count: infinite; will-change: transform; }
 .bg-fall i { display: block; width: 100%; height: 100%; animation: bg-sway 4.5s ease-in-out infinite alternate; }
 .bg-fall.petal { width: 14px; height: 14px; }

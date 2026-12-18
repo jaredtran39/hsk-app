@@ -185,6 +185,8 @@
     var lk = document.getElementById('lookup'); if (lk) lk.remove();
     var main = u.$('#main'); main.innerHTML = '';
     u.$$('.nav a').forEach(function (a) { a.classList.toggle('active', a.dataset.view === viewName); });
+    document.body.setAttribute('data-view', viewName);
+    document.body.classList.toggle('top-level', !r.args.length && NAV.some(function (n) { return n[0] === viewName; }));
     setTitle('');
     try {
       var ret = H.views[viewName].render(main, r);
@@ -212,6 +214,18 @@
         return '<a href="#/' + n[0] + '" data-view="' + n[0] + '"><span class="ic">' + n[1] + '</span>' + n[2] + '</a>';
       }).join('') + '</nav><main id="main" tabindex="-1"></main></div>';
     u.$('#back').addEventListener('click', function () { if (history.length > 1) history.back(); else H.app.go('#/home'); });
+    // Bàn phím ảo trên máy cảm ứng: ẩn thanh dưới khi đang gõ, giữ ô nhập trong tầm nhìn
+    var coarse = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+    var TYPING = /^(text|search|email|password|number|tel|url)$/;
+    document.addEventListener('focusin', function (ev) {
+      var t = ev.target;
+      if (!coarse || !t || !(t.tagName === 'TEXTAREA' || (t.tagName === 'INPUT' && TYPING.test(t.type || 'text')))) return;
+      document.body.classList.add('kb-open');
+      setTimeout(function () { try { t.scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (e) {} }, 300);
+    });
+    document.addEventListener('focusout', function () { setTimeout(function () {
+      var a = document.activeElement; if (!a || !(a.tagName === 'INPUT' || a.tagName === 'TEXTAREA')) document.body.classList.remove('kb-open');
+    }, 100); });
     // Nút phát âm dùng chung
     document.addEventListener('click', function (ev) {
       var b = ev.target.closest('[data-speak]');

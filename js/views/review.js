@@ -63,7 +63,7 @@
       var total = done + queue.length + (cur ? 1 : 0);
       var timeLeft = isFinite(limitMs) ? Math.max(0, Math.ceil((limitMs - (Date.now() - startAt)) / MIN)) + ' phút còn lại · ' : '';
       return '<div class="progress-top"><i style="width:' + (total ? Math.round(done * 100 / total) : 0) + '%"></i></div>' +
-        '<div class="row small muted" style="margin-bottom:.5rem"><span>' + timeLeft + 'Còn ' + (queue.length + (cur ? 1 : 0)) + ' thẻ</span><span class="spacer"></span><span>Space: lật · 1–4: chấm</span></div>';
+        '<div class="row small muted" style="margin-bottom:.5rem"><span>' + timeLeft + 'Còn ' + (queue.length + (cur ? 1 : 0)) + ' thẻ</span><span class="spacer"></span><span class="kbd">Space: lật · 1–4: chấm</span></div>';
     }
 
     function next() {
@@ -81,8 +81,8 @@
     }
 
     function intro(w) {
-      el.innerHTML = header() + '<div class="card flash"><span class="tag">Từ mới</span>' + wordBack(w) + '<div id="wguide" style="width:100%"></div>' +
-        '<button class="btn primary block" id="nextb" style="margin-top:.75rem">Bắt đầu học từ này</button></div>';
+      el.innerHTML = header() + '<div class="card flash study split"><div class="study-main"><span class="tag">Từ mới</span>' + wordBack(w) + '</div><div class="study-side" id="wguide" style="width:100%"></div>' +
+        '<div class="study-actions"><button class="btn primary block" id="nextb">Bắt đầu học từ này</button></div></div>';
       if (H.settings.get('writeGuide') !== false && H.write && H.write.guide) H.write.guide(u.$('#wguide', el), w);
       H.tts.speak(w.hanzi);
       u.$('#nextb', el).onclick = function () {
@@ -108,10 +108,10 @@
         front = '<div>' + H.ui.vi(w) + '</div><div>' + H.pinyin.html(w, { force: true }) + ' ' + H.ui.speakBtn(w.hanzi) + '</div><p class="small muted">Viết từng chữ vào ô. Sai 3 lần trên một nét sẽ hiện gợi ý.</p>' +
           '<div class="writer-box" id="wbox"></div><p class="small" id="wmsg"></p>';
       }
-      el.innerHTML = header() + '<div class="card flash"><span class="tag">' + H.deck.TYPE_NAME[t] + '</span>' + front +
+      el.innerHTML = header() + '<div class="card flash study" id="fcard"><div class="study-main"><span class="tag">' + H.deck.TYPE_NAME[t] + '</span>' + front + '</div>' +
         '<div class="answer hidden" id="ans">' + wordBack(w) + '</div>' +
-        (t === 'tone' || t === 'writing' ? '' : '<button class="btn primary block" id="flip" style="margin-top:.75rem">Lật thẻ (Space)</button>') +
-        '<div id="grades"></div></div>';
+        '<div class="study-actions">' + (t === 'tone' || t === 'writing' ? '' : '<button class="btn primary block" id="flip">Lật thẻ <span class="kbd">(Space)</span></button>') +
+        '<div id="grades"></div></div></div>';
       if (t === 'listening') { var play = function () { H.tts.speak(w.hanzi); }; u.$('#play', el).onclick = play; play(); }
       if (t === 'recognition') { /* không đọc trước để tự nhớ âm */ }
       var flip = u.$('#flip', el); if (flip) flip.onclick = function () { reveal(card, w); };
@@ -148,7 +148,7 @@
 
     function reveal(card, w, suggested, note) {
       if (flipped) return; flipped = true;
-      u.$('#ans', el).classList.remove('hidden');
+      u.$('#ans', el).classList.remove('hidden'); var fc = u.$('#fcard', el); if (fc) fc.classList.add('split');
       var f = u.$('#flip', el); if (f) f.remove();
       if (card.type !== 'listening' && card.type !== 'tone') H.tts.speak(w.hanzi);
       var pv = H.srs.preview(card);

@@ -45,14 +45,14 @@
       el.innerHTML = '<div class="progress-top"><i style="width:' + Math.round(i * 100 / n) + '%"></i></div>' +
         '<div class="card flash"><span class="tag">' + KINDS[item.kind] + '</span><button class="btn" id="play" style="font-size:2rem;min-width:96px;min-height:96px;border-radius:50%">' + H.ui.ICON_SPEAK + '</button>' +
         '<div class="row"><button class="btn small" id="slow">Nghe chậm</button></div>' +
-        (item.kind === 'type' ? '<input type="text" id="inp" placeholder="ví dụ ni3 hao3 hoặc nǐ hǎo" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn primary block" id="chk">Kiểm tra (Enter)</button>' :
+        (item.kind === 'type' ? '<input type="text" id="inp" placeholder="ví dụ ni3 hao3 hoặc nǐ hǎo" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done"><button class="btn primary block" id="chk">Kiểm tra <span class="kbd">(Enter)</span></button>' :
           '<div class="options" style="width:100%">' + item.options.map(function (o, k) { return '<button class="btn' + (o.hz ? ' hz' : '') + '" data-v="' + u.esc(o.v) + '">' + (k + 1) + '. ' + u.esc(o.label) + '</button>'; }).join('') + '</div>') +
         '<div id="res"></div></div>';
       var play = function (rate) { H.tts.speak(item.say, rate ? { rate: rate } : null); };
       u.$('#play', el).onclick = function () { play(); }; u.$('#slow', el).onclick = function () { play(0.6); };
       play();
       if (item.kind === 'type') {
-        var inp = u.$('#inp', el); inp.focus();
+        var inp = u.$('#inp', el); if (!(window.matchMedia && matchMedia('(pointer: coarse)').matches)) inp.focus();
         var chk = function () { answer(H.pinyin.normInput(inp.value) === item.answer); };
         u.$('#chk', el).onclick = chk; inp.onkeydown = function (e) { if (e.key === 'Enter') { e.preventDefault(); if (u.$('#nextb', el)) u.$('#nextb', el).click(); else chk(); } };
       } else u.$$('[data-v]', el).forEach(function (b) {
@@ -71,7 +71,7 @@
       H.store.log({ ev: 'listen', kind: item.kind, ok: ok });
       u.$('#res', el).innerHTML = '<p style="margin-top:.6rem"><b>' + (ok ? 'Đúng' : 'Chưa đúng') + '</b>: <span class="hz">' + u.esc(item.reveal) + '</span></p>' +
         (item.word ? '<a class="small" href="#/word/' + encodeURIComponent(item.word.key) + '" target="_blank" rel="noopener">Xem từ</a>' : '') +
-        '<button class="btn primary block" id="nextb">Tiếp (Enter)</button>';
+        '<button class="btn primary block" id="nextb">Tiếp <span class="kbd">(Enter)</span></button>';
       u.$('#nextb', el).onclick = function () { i++; one(); }; u.$('#nextb', el).focus();
     }
     function end() {
@@ -93,7 +93,7 @@
     var voices = H.tts.zhVoices();
     el.innerHTML = (!H.tts.supported ? '<div class="notice">Trình duyệt này không hỗ trợ đọc thành tiếng (speechSynthesis).</div>' :
       !voices.length ? '<div class="notice">Chưa thấy giọng tiếng Trung trên máy. Xem hướng dẫn cài giọng trong <a href="#/settings">Cài đặt</a>. Nếu vừa mở app, đợi vài giây rồi tải lại trang.</div>' : '') +
-      '<div class="card"><h2>Bài nghe HSK ' + H.settings.get('level') + '</h2><div class="grid">' +
+      '<div class="card"><h2>Bài nghe HSK ' + H.settings.get('level') + '</h2><div class="grid menu-grid">' +
       Object.keys(KINDS).map(function (k) { return '<a class="btn" href="#/listen?k=' + k + '">' + KINDS[k] + '</a>'; }).join('') +
       Object.keys(MORE).map(function (k) { return '<a class="btn" href="#/listen?k=' + k + '">' + MORE[k] + '</a>'; }).join('') +
       '</div><p class="small muted" style="margin-top:.6rem">Bài âm tiết đơn chỉ dùng chữ có một cách đọc, để giọng đọc máy đọc đúng thanh. Bài hai âm tiết cho chọn trong 20 tổ hợp thanh (4 × 4, cộng 4 tổ hợp có thanh nhẹ ở âm tiết sau). Chính tả câu lấy câu ví dụ và câu trong bài đọc không vượt cấp bạn chọn. Hội thoại do AI soạn, cần kiểm.</p></div>';
@@ -121,18 +121,18 @@
         var s = P[i], chars = H.voice.hanOnly(s.zh), sy = H.voice.tonesOf(s.w);
         el.innerHTML = '<div class="progress-top"><i style="width:' + Math.round(i * 100 / P.length) + '%"></i></div>' +
           '<div class="card"><span class="tag">Chính tả câu · ' + chars.length + ' chữ</span>' +
-          '<div class="row" style="margin:.6rem 0"><button class="btn" id="play">' + H.ui.ICON_SPEAK + ' Nghe (Space)</button><button class="btn" id="slow">Nghe chậm</button></div>' +
+          '<div class="row" style="margin:.6rem 0"><button class="btn" id="play">' + H.ui.ICON_SPEAK + ' Nghe <span class="kbd">(Space)</span></button><button class="btn" id="slow">Nghe chậm</button></div>' +
           (tiles ? '<p class="small">Bấm các ô theo đúng thứ tự câu nghe được.</p><div class="answer-line tiles" id="line"></div><div class="tiles" id="bank">' +
             u.shuffle(s.w.filter(function (t) { return /[㐀-鿿]/.test(t[0]); }).map(function (t, k) { return [t[0], k]; })).map(function (x) { return '<button class="btn hz" data-k="' + x[1] + '">' + u.esc(x[0]) + '</button>'; }).join('') + '</div>'
-            : '<label class="field"><span>Gõ chữ Hán, hoặc pinyin (dấu hay số đều được, ví dụ wo3 xue2)</span><input type="text" id="inp" lang="zh-CN" autocomplete="off" autocapitalize="off" spellcheck="false"></label>') +
-          '<div class="row"><button class="btn primary" id="chk">Kiểm tra (Enter)</button><button class="btn small" id="mode">' + (tiles ? 'Gõ bàn phím' : 'Không gõ được chữ Hán? Xếp ô chữ') + '</button></div><div id="res"></div></div>';
+            : '<label class="field"><span>Gõ chữ Hán, hoặc pinyin (dấu hay số đều được, ví dụ wo3 xue2)</span><input type="text" id="inp" lang="zh-CN" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done"></label>') +
+          '<div class="row"><button class="btn primary" id="chk">Kiểm tra <span class="kbd">(Enter)</span></button><button class="btn small" id="mode">' + (tiles ? 'Gõ bàn phím' : 'Không gõ được chữ Hán? Xếp ô chữ') + '</button></div><div id="res"></div></div>';
         var play = function (rate) { H.tts.speak(s.zh, rate ? { rate: rate } : null); };
         u.$('#play', el).onclick = function () { play(); }; u.$('#slow', el).onclick = function () { play(0.6); };
         u.$('#mode', el).onclick = function () { tiles = !tiles; one(); };
         play();
         if (tiles) {
           el.onclick = function (e) { var b = e.target.closest('[data-k]'); if (!b || u.$('#nextb', el)) return; (b.parentNode.id === 'bank' ? u.$('#line', el) : u.$('#bank', el)).appendChild(b); };
-        } else { el.onclick = null; var inp = u.$('#inp', el); inp.focus(); inp.onkeydown = function (e) { if (e.key === 'Enter') { e.preventDefault(); if (u.$('#nextb', el)) u.$('#nextb', el).click(); else check(); } }; }
+        } else { el.onclick = null; var inp = u.$('#inp', el); if (!(window.matchMedia && matchMedia("(pointer: coarse)").matches)) inp.focus(); inp.onkeydown = function (e) { if (e.key === 'Enter') { e.preventDefault(); if (u.$('#nextb', el)) u.$('#nextb', el).click(); else check(); } }; }
         u.$('#chk', el).onclick = check;
         function check() {
           if (u.$('#nextb', el)) return;
@@ -154,7 +154,7 @@
           u.$('#res', el).innerHTML = '<p style="margin-top:.6rem"><b>' + (ok ? 'Đúng' : 'Chưa đúng') + '</b> (' + marks.filter(function (m) { return m.ok; }).length + '/' + marks.length + ')</p>' +
             '<div class="row" style="gap:.3rem">' + marks.map(function (m, k) { return '<span class="syl ' + (m.ok ? 'ok' : 'bad') + '"><span class="hz">' + u.esc(chars[k]) + '</span><br><small>' + u.esc(H.pinyin.mark(sy[k] ? sy[k].base : '', sy[k] ? sy[k].tone : 5)) + '</small></span>'; }).join('') + '</div>' +
             '<div class="hz ex-zh" style="margin-top:.5rem">' + H.ui.sentence(s.w) + '</div><p class="small">' + u.esc(s.vi || '') + (s.ai ? ' <span class="tag ai">AI – cần kiểm</span>' : '') + '</p>' +
-            '<button class="btn primary block" id="nextb">Tiếp (Enter)</button>';
+            '<button class="btn primary block" id="nextb">Tiếp <span class="kbd">(Enter)</span></button>';
           u.$('#nextb', el).onclick = function () { i++; one(); }; u.$('#nextb', el).focus();
         }
       }

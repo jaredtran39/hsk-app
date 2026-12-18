@@ -47,7 +47,7 @@
         var chars = H.db.chars(L).length;
         var pct = function (a, b) { return b ? Math.round(a * 100 / b) : 0; };
         el.innerHTML =
-          '<div class="card"><div class="art-hero">' + (H.art ? H.art.svg('scene') : '') + '</div><div class="row"><h1 style="margin:0">HSK ' + L + '</h1><span class="tag">Đề cương ' + (st.standard === '2025' ? '2025' : 'GF 0025-2021') + '</span><span class="spacer"></span>' +
+          '<div class="card home-hero"><div class="art-hero">' + (H.art ? H.art.svg('scene') : '') + '</div><div class="home-main"><div class="row"><h1 style="margin:0">HSK ' + L + '</h1><span class="tag">Đề cương ' + (st.standard === '2025' ? '2025' : 'GF 0025-2021') + '</span><span class="spacer"></span>' +
           '<a class="btn small" href="#/settings">Đổi cấp</a></div>' +
           '<div class="grid grid-4" style="margin-top:.75rem">' +
           '<div class="stat"><b>' + s.due + '</b><span>đến hạn</span></div>' +
@@ -55,7 +55,8 @@
           '<div class="stat"><b>' + k.streak + '</b><span>ngày liên tiếp</span></div>' +
           '<div class="stat"><b>' + s.reviewsToday + '</b><span>lượt hôm nay</span></div></div>' +
           timePicker(st.sessionMinutes) +
-          '<p class="small muted" style="margin:.4rem 0 0">Ôn thẻ đến hạn, học từ mới, rồi một bài nghe hoặc viết ngắn. Hết giờ thì phiên dừng ở thẻ đang học.</p></div>' +
+          '<p class="small muted" style="margin:.4rem 0 0">Ôn thẻ đến hạn, học từ mới, rồi một bài nghe hoặc viết ngắn. Hết giờ thì phiên dừng ở thẻ đang học.</p></div></div>' +
+          '<div class="home-cols">' +
           '<div class="card"><h2>Tiến độ HSK ' + L + '</h2>' +
           skill('Từ vựng đã học', learnedL, total) +
           skill('Từ đã thuộc (khoảng ôn ≥ 21 ngày)', countMature(s, L, st.standard), total) +
@@ -64,7 +65,7 @@
           '<div class="card"><h2>Lối tắt</h2><div class="grid grid-2">' +
           '<a class="btn" href="#/review?mode=due">Chỉ ôn thẻ đến hạn</a><a class="btn" href="#/review?mode=new">Chỉ học từ mới</a>' +
           '<a class="btn" href="#/read">Bài đọc HSK ' + L + '</a><a class="btn" href="#/speak">Luyện nói</a>' +
-          '<a class="btn" href="#/mistakes">Sổ tay lỗi</a><a class="btn" href="#/hanzi/radicals">214 bộ thủ</a></div></div>';
+          '<a class="btn" href="#/mistakes">Sổ tay lỗi</a><a class="btn" href="#/hanzi/radicals">214 bộ thủ</a></div></div></div>';
         bindPicker(el);
         function skill(name, a, b) {
           return '<div style="margin-top:.5rem"><div class="row small"><span>' + name + '</span><span class="spacer"></span><b>' + a + '/' + b + '</b></div><div class="bar"><i style="width:' + pct(a, b) + '%"></i></div></div>';
